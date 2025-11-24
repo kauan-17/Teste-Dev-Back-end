@@ -1,0 +1,2 @@
+br\com\itshare\supportdashboard\dto\ErrorResponse.class
+br\com\itshare\supportdashboard\exception\GlobalExceptionHandler.class
